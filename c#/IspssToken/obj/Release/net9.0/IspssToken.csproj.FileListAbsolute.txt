@@ -1,0 +1,14 @@
+E:\ISPSS Token\c#\IspssToken\bin\Release\net9.0\IspssToken.exe
+E:\ISPSS Token\c#\IspssToken\bin\Release\net9.0\IspssToken.deps.json
+E:\ISPSS Token\c#\IspssToken\bin\Release\net9.0\IspssToken.runtimeconfig.json
+E:\ISPSS Token\c#\IspssToken\bin\Release\net9.0\IspssToken.dll
+E:\ISPSS Token\c#\IspssToken\bin\Release\net9.0\IspssToken.pdb
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.GeneratedMSBuildEditorConfig.editorconfig
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.AssemblyInfoInputs.cache
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.AssemblyInfo.cs
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.csproj.CoreCompileInputs.cache
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.dll
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\refint\IspssToken.dll
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.pdb
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\IspssToken.genruntimeconfig.cache
+E:\ISPSS Token\c#\IspssToken\obj\Release\net9.0\ref\IspssToken.dll
