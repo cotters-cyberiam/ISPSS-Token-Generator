@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IspssToken")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+301e3d11a66c4d5ae67e04a411ef6c78e95b9659")]
 [assembly: System.Reflection.AssemblyProductAttribute("IspssToken")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IspssToken")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
