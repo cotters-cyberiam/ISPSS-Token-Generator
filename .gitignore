@@ -1,0 +1,46 @@
+# IDE
+.idea/
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Go
+go/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go/vendor/
+
+# .NET / C#
+# Debug/Release build artifacts
+**/bin/
+**/obj/
+*.nupkg
+*.log
+*.tmp
+*.cache
+*.nupkg.metadata
+*.snk
+
+# User-specific files
+*.rsuser
+*.csproj.user
+*.vcxproj.user
+*dbmdl
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
